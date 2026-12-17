@@ -6,12 +6,16 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The line
 was picked from a 32-candidate pool across seven premise clusters,
 prescreened with a local selector and ranked in a head-to-head
 tournament; each revision swaps in the next finalist, champion last.
-This revision: Marcus boat champion line.
+This revision: final-window orthogonal version, 1,440
+successes. The Marcus boat champion scored weakly in
+round 1, so this revision swaps the institution cluster
+for a self-confession arithmetic line, picked by a
+dual-judge head-to-head.
 """
 
 import os
 
-LINE = "Payroll believed my monthly bonus job: by 9:43 Marcus had been paid 43 times and bought the office a boat named Severance."
+LINE = "I set it to every minute so I would catch a failure fast; I caught 1,440 successes and Brenda's phone now vibrates in Morse."
 
 
 def main() -> None:
