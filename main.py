@@ -6,12 +6,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The line
 was picked from a 32-candidate pool across seven premise clusters,
 prescreened with a local selector and ranked in a head-to-head
 tournament; each revision swaps in the next finalist, champion last.
-This revision: invented audit line.
+This revision: Dave career in 43 minutes line.
 """
 
 import os
 
-LINE = "I invented a monthly audit; by lunch Compliance had opened 237 cases, closed 236, and promoted the one folder I made up."
+LINE = "I set Dave's performance review to monthly; by minute 43 HR had promoted him, demoted him, and sent flowers for his retirement."
 
 
 def main() -> None:
