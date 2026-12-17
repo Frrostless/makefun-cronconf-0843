@@ -6,12 +6,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The line
 was picked from a 32-candidate pool across seven premise clusters,
 prescreened with a local selector and ranked in a head-to-head
 tournament; each revision swaps in the next finalist, champion last.
-This revision: five-star rating line.
+This revision: 43,200 chances line.
 """
 
 import os
 
-LINE = "I typed five stars because it looked like a rating; Dave now has 1,440 five-star reminders a day to hydrate and breathe."
+LINE = "Monthly felt lonely, so I gave the job 43,200 chances to feel wanted; Brenda's phone now vibrates in Morse code for help."
 
 
 def main() -> None:
