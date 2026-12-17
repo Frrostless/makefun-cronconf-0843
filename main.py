@@ -6,12 +6,12 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The line
 was picked from a 32-candidate pool across seven premise clusters,
 prescreened with a local selector and ranked in a head-to-head
 tournament; each revision swaps in the next finalist, champion last.
-This revision: Dave career in 43 minutes line.
+This revision: Marcus boat champion line.
 """
 
 import os
 
-LINE = "I set Dave's performance review to monthly; by minute 43 HR had promoted him, demoted him, and sent flowers for his retirement."
+LINE = "Payroll believed my monthly bonus job: by 9:43 Marcus had been paid 43 times and bought the office a boat named Severance."
 
 
 def main() -> None:

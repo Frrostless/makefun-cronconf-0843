@@ -10,7 +10,7 @@ every minute instead of once a month. The line was chosen from a
 local selector and ranked in a head-to-head tournament; five
 finalists are committed as successive revisions, champion last.
 
-Current revision: 4 (line length 127 characters).
+Current revision: 5 (line length 122 characters).
 
 ## Run it
 
